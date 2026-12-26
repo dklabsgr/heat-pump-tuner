@@ -1,5 +1,5 @@
 # 🌡️ Heat Pump Tuner
-![Λήψεις](https://img.shields.io/github/downloads/dklabsgr/heat-pump-tuner/total?label=%CE%BB%CE%AE%CF%88%CE%B5%CE%B9%CF%82&color=0B6E79)
+![Downloads](https://img.shields.io/github/downloads/dklabsgr/heat-pump-tuner/total?color=0B6E79)
 
 **Μια πρόταση για την καμπύλη αντιστάθμισης της αντλίας θερμότητας, εύκολα και δωρεάν.**
 
